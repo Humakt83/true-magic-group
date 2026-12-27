@@ -7,9 +7,8 @@
   <nav>
     <a href="{base}/" aria-current={$page.url.pathname === '/' ? 'page' : undefined}>Etusivu</a>
     <a href="{base}/events/" aria-current={$page.url.pathname === '/events/' ? 'page' : undefined}>Tapahtumat</a>
-    <a href="{base}/cube/" aria-current={$page.url.pathname === '/cube/' ? 'page' : undefined}>Commander Cube</a>
-    <a href="{base}/tornit/" aria-current={$page.url.pathname === '/tornit/' ? 'page' : undefined}>7 Towers Cube</a>
-    <a href="{base}/draft/" aria-current={$page.url.pathname === '/draft/' ? 'page' : undefined}>Cube Draft</a>
+    <a href="{base}/legends" aria-current={$page.url.pathname === '/legends/' ? 'page' : undefined}>Legendat</a>
+    <a href="{base}/gallery/" aria-current={$page.url.pathname === '/gallery/' ? 'page' : undefined}>Galleria</a>
   </nav>
 </main>
 
