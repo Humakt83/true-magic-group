@@ -7,7 +7,7 @@
   <nav>
     <a href="{base}/" aria-current={$page.url.pathname === '/' ? 'page' : undefined}>Etusivu</a>
     <a href="{base}/events/" aria-current={$page.url.pathname === '/events/' ? 'page' : undefined}>Tapahtumat</a>
-    <a href="{base}/legends" aria-current={$page.url.pathname === '/legends/' ? 'page' : undefined}>Legendat</a>
+    <a href="{base}/legends/" aria-current={$page.url.pathname === '/legends/' ? 'page' : undefined}>Legendat</a>
     <a href="{base}/gallery/" aria-current={$page.url.pathname === '/gallery/' ? 'page' : undefined}>Galleria</a>
   </nav>
 </main>
