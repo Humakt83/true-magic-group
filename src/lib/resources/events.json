@@ -658,5 +658,145 @@
         }
       ]
     }
+  },
+  {
+    "title": "Järvenpään MagicFest 2026",
+    "when": "10/15/2026",
+    "images": ["Jarvenpaa/1.jpg","Jarvenpaa/2.jpg","Jarvenpaa/3.jpg", "Jarvenpaa/4.jpg"],
+    "participants": "Risto, Tero, Jani, Janne, Hannu",
+    "tournament": {
+      "winner": "Risto",
+      "events": [
+        {
+          "name": "Commander Cube draft star",
+          "scoring": "3 pistettä voitosta, star moninpelimuodossa voi olla useita voittajia.",
+          "results": [
+            {
+              "player": "Hannu",
+              "score": 3
+            },
+            {
+              "player": "Tero",
+              "score": 3
+            }
+          ]
+        },
+        {
+          "name": "Commander random pakoilla star",
+          "scoring": "3 pistettä voitosta, star moninpelimuodossa voi olla useita voittajia. Pakat: Edric (Risto), Thanos (Janne), Michelangelo & Donatello, Party Planners (Jani), Slivereitä olemmeko Heitä (Tero), Mendicant Core (Hannu)",
+          "results": [
+            {
+              "player": "Risto",
+              "score": 3
+            },
+            {
+              "player": "Janne",
+              "score": 3
+            }
+          ]
+        },
+        {
+          "name": "Pauper Swiss",
+          "scoring": "3 pistettä voitosta, 1 piste tasapelistä. Kaikki pelataan. Pakat arvottiin pelaajille: Risto (Tontut), Jani (Kiln Burn), Tero (Mustat Säkit), Hannu (Sankarit), Janne (Lol Rentu).",
+          "matchups": [{
+            "deck1": "Tontut",
+            "deck2": "Sankarit",
+            "results": "2-1"
+          },
+          {
+            "deck1": "Sankarit",
+            "deck2": "Kiln Burn",
+            "results": "2-1"
+          },
+          {
+            "deck1": "Mustat Säkit",
+            "deck2": "Kiln Burn",
+            "results": "2-1"
+          },
+          {
+            "deck1": "Mustat Säkit",
+            "deck2": "Tontut",
+            "results": "2-0"
+          },
+          {
+            "deck1": "Kiln Burn",
+            "deck2": "Lol Rentu",
+            "results": "2-0"
+          },
+          {
+            "deck1": "Kiln Burn",
+            "deck2": "Tontut",
+            "results": "2-0"
+          },
+          {
+            "deck1": "Sankarit",
+            "deck2": "Mustat Säkit",
+            "results": "0-2"
+          },
+          {
+            "deck1": "Tontut",
+            "deck2": "Lol Rentu",
+            "results": "2-0"
+          },
+          {
+            "deck1": "Mustat Säkit",
+            "deck2": "Lol Rentu",
+            "results": "1-2"
+          },{
+            "deck1": "Sankarit",
+            "deck2": "Lol Rentu",
+            "results": "0-2"
+          }],
+          "results": [
+            {
+              "player": "Risto",
+              "score": 9
+            },
+            {
+              "player": "Jani",
+              "score": 6
+            },
+            {
+              "player": "Tero",
+              "score": 6
+            },
+            {
+              "player": "Janne",
+              "score": 6
+            },
+            {
+              "player": "Hannu",
+              "score": 3
+            }
+          ]
+        },
+        { 
+          "name": "Sealed Swiss Eri Seteillä",
+          "scoring": "Jokainen pelaaja valitsee esivalituista seteistä setin mistä tekee sealed pakkansa. Samaa settiä ei saa valita uudelleen. Pelaaja joilla on vähiten pisteitä aloittaa valitsemisen ja pelaaja jolla on eniten pisteitä valitsee vikana. Kaikki pelataan, 3 pistettä per voitto ja 1 piste tasapelistä. <br /><br />Valitut setit olivat Bloomburrow (Jani), Edge of Eternities (Hannu), Reality Fracture (Janne), Tarkir: Dragonstorm (Tero) ja Secrets of Strixhaven (Risto).",
+          "results": [
+            {
+              "player": "Risto",
+              "score": 9
+            },
+            {
+              "player": "Tero",
+              "score": 9
+            },
+            {
+              "player": "Janne",
+              "score": 9
+            },
+            {
+              "player": "Hannu",
+              "score": 3
+            },
+            {
+              "player": "Jani",
+              "score": 0
+            }
+          ]
+        }
+      ]
+    }
   }
 ]

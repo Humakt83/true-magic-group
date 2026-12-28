@@ -1,6 +1,5 @@
 <script>
   import Commandments from './Commandments.svelte';
-  import Legends from './Legends.svelte';
   import Members from './Members.svelte';
   import mainImage from '$lib/images/main1.jpg';
 </script>
@@ -19,8 +18,6 @@
   <Members></Members>
 
   <Commandments></Commandments>
-
-  <Legends></Legends>
 
 </main>
 
