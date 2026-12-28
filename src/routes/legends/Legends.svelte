@@ -32,7 +32,7 @@
     p {
       background-color: $paragraph-bg-color;
       padding: 0.5rem 1rem;
-      border-radius: 2px;
+      border-radius: $border-radius;
     }
   }
 </style>

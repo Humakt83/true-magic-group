@@ -58,7 +58,7 @@
         
         img {
           max-width: 160px;
-          border-radius: 15px;
+          border-radius: $border-radius;
           border-right: 7px solid $paragraph-bg-color;
         }
 
