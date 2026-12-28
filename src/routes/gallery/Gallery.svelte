@@ -1,6 +1,13 @@
+<!-- @migration-task Error while migrating Svelte code: Cannot use `export let` in runes mode — use `$props()` instead
+https://svelte.dev/e/legacy_export_invalid -->
 <script>
   import { isValid, parse, format } from 'date-fns';
+  import Dialog from '$lib/Dialog.svelte';
+
   export let gallery;
+
+  let dialog;
+  let modalImage = null;
 
   const images = import.meta.glob("$lib/images/Gallery/*.jpg", {
     eager: true,
@@ -25,6 +32,11 @@
     })
   }
 
+  function zoomImage(image) {
+    modalImage = image;
+    dialog.showModal();
+  }
+
   sortImages();
 </script>
 
@@ -34,13 +46,18 @@
   <div class="gallery">
     {#each gallery as image}
     <div class="imageContainer">
-      <span>{image.imageName.split('.jpg')[0]}</span>
-      <img src={`${findMatchingImage(image.imageName)}`} alt={image.imageName} />
+      <span>{image.imageName.split('.')[0]}</span>
+      <img src={`${findMatchingImage(image.imageName)}`} alt={image.imageName} on:click={() => zoomImage(image)}/>
       <span>{parseDate(image.created)}</span>
     </div>
     {/each}
   </div>
 </main>
+
+<Dialog bind:dialog>
+  <h2 class="modal-header">{modalImage ? modalImage.imageName.split('.jpg')[0] : ''}</h2>
+  <img class="modal-image" src={`${findMatchingImage(modalImage?.imageName)}`} alt={modalImage?.imageName} />
+</Dialog>
 
 <style lang="scss" scoped>
   @import "../../vars.scss";
@@ -84,6 +101,16 @@
           }
         }
       }
+    }
+  }
+
+  .modal-image {
+    max-width: 1200px;
+    max-height: 1200px;
+
+    @media screen and (max-width: 600px) {
+      max-width: 100%;
+      max-height: 100%;
     }
   }
 </style>
