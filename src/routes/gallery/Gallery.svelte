@@ -46,7 +46,7 @@ https://svelte.dev/e/legacy_export_invalid -->
   <div class="gallery">
     {#each gallery as image}
     <div class="imageContainer">
-      <span>{image.imageName.split('.')[0]}</span>
+      <span>{image.name}</span>
       <img src={`${findMatchingImage(image.imageName)}`} alt={image.imageName} on:click={() => zoomImage(image)}/>
       <span>{parseDate(image.created)}</span>
     </div>
@@ -56,7 +56,7 @@ https://svelte.dev/e/legacy_export_invalid -->
 
 <Dialog bind:dialog>
   {#if !!modalImage}
-    <h2 class="modal-header">{modalImage.imageName.split('.jpg')[0]}</h2>
+    <h2 class="modal-header">{modalImage.name}</h2>
     <img class="modal-image" src={`${findMatchingImage(modalImage?.imageName)}`} alt={modalImage?.imageName} />
   {/if}
 </Dialog>
