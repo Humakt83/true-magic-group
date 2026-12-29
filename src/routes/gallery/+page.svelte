@@ -5,6 +5,6 @@ import Gallery from './Gallery.svelte';
 
 </script>
 <main>
-  <h2 id="events">Galleria</h2>
+  <h2 id="gallery">Galleria</h2>
   <Gallery gallery={gallery}></Gallery>
 </main>

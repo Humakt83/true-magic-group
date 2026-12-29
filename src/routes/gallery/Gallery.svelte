@@ -55,8 +55,10 @@ https://svelte.dev/e/legacy_export_invalid -->
 </main>
 
 <Dialog bind:dialog>
-  <h2 class="modal-header">{modalImage ? modalImage.imageName.split('.jpg')[0] : ''}</h2>
-  <img class="modal-image" src={`${findMatchingImage(modalImage?.imageName)}`} alt={modalImage?.imageName} />
+  {#if !!modalImage}
+    <h2 class="modal-header">{modalImage.imageName.split('.jpg')[0]}</h2>
+    <img class="modal-image" src={`${findMatchingImage(modalImage?.imageName)}`} alt={modalImage?.imageName} />
+  {/if}
 </Dialog>
 
 <style lang="scss" scoped>
